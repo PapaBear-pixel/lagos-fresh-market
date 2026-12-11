@@ -35,15 +35,29 @@ https://cognizant-agenticweb.devpost.com/ — deadline **11 Jan 2027, 17:00 WAT*
       README with the real URL; the network URL is `<host>/lagos_fresh_market`.
 - [ ] **Demo video (< 2 minutes, YouTube, public):** Peter on camera explaining the
       project, with footage of the site running in a browser (AI narration is not
-      allowed; judges are not required to watch past 2:00). Suggested script:
+      allowed; judges are not required to watch past 2:00). **Draft ready:**
+      silent captioned cut (1:42) + finished script + shot list in `video/`
+      (`video/SCRIPT.md`) — Peter records his own on-camera/voiceover version
+      over it and uploads to his own YouTube channel (no personal channel exists
+      yet; creating one needs his own face/ID verification). Suggested script:
       0:00 the problem (Mile 12 prices/stock in naira), 0:30 ask the assistant +
       basket, 1:00 place a demo delivery order + confirmation dialog, 1:30 the
       public network files and how another site can call it.
-- [ ] **Screenshots** of the site (at least one) for the Devpost form.
+- [ ] **Screenshots** of the site (at least one) for the Devpost form — 8 ready
+      in `video/screenshots/` (hero, catalogue, basket, checkout, confirmation,
+      assistant, network JSON, manifest).
 - [ ] **Text description** for the Devpost form (draft in README.md "What the
       assistant can do" — adapt it, ~1 paragraph + feature list).
-- [ ] **Push the code to a public GitHub repo** (e.g. `PapaBear-pixel/lagos-fresh-market`)
-      and link it in the submission. Nothing has been pushed yet.
+- [x] **Push the code to a public GitHub repo** — DONE 11 Dec 2026:
+      https://github.com/PapaBear-pixel/lagos-fresh-market (public, main,
+      commit 4613d98, Apache-2.0). Fresh-clone verified: 10/10 tests pass, all
+      public files return 200.
+- [x] **Video draft** — DONE 11 Dec 2026: silent captioned draft cut
+      (`video/lagos-fresh-market-demo-silent.mp4`, 1:42, 1280×800, no audio) from
+      the real running site, plus finished script + shot list (`video/SCRIPT.md`)
+      and 8 screenshots (`video/screenshots/`). **NOT submittable as-is: Peter
+      must record his own on-camera/voiceover version (AI narration banned)
+      and upload it to his own YouTube channel.**
 - [ ] **Live check with a real key:** open the deployed site, add your own LLM key
       in ⚙ AI model settings, try each sample query in `agent-manifest.json`
       (especially the order flow and the "cannot do" question), then delete the saved
