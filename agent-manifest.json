@@ -1,0 +1,80 @@
+{
+    "actions": {
+        "agentTools": [
+            "get_market_state",
+            "add_to_basket",
+            "set_basket_quantities",
+            "place_demo_order"
+        ],
+        "bridge": "./bridge/action-bridge.html",
+        "module": "./site-actions.js",
+        "version": 1
+    },
+    "agent_mcp": {
+        "available": false,
+        "front_man": "market_assistant",
+        "network": "lagos_fresh_market",
+        "protocol": "nsdeploy-agent-mcp/v1",
+        "reason": "This is a static bundle; a public MCP facade requires an application host."
+    },
+    "allowed_peers": [],
+    "brand": "Lagos Fresh Market Assistant",
+    "deployment": {
+        "browser_mock": false,
+        "direct_byok": true,
+        "direct_mcp_requires_cors": true,
+        "mode": "static",
+        "public_mcp_facade": false,
+        "self_contained_runtime": true
+    },
+    "linking": {
+        "exports": [
+            {
+                "aliases": [
+                    "lagos_fresh_market",
+                    "market_assistant"
+                ],
+                "front_man": "market_assistant",
+                "network": "lagos_fresh_market",
+                "url": "lagos_fresh_market"
+            }
+        ],
+        "imports": [],
+        "link_updates": {
+            "mode": "browser-local"
+        },
+        "protocol": "nsdeploy-link/v1"
+    },
+    "llm_router": {
+        "base_url": "https://api.otari.ai/api/v1",
+        "byok_router": "https://api.otari.ai/api/v1",
+        "mock": false
+    },
+    "networks": [
+        {
+            "description": "Ask about today's produce, prices in naira and stock, fill your basket and place a demo order for pickup or delivery in Lagos.",
+            "front_man": "market_assistant",
+            "hocon": "./lagos_fresh_market.network.json",
+            "name": "lagos_fresh_market",
+            "sample_queries": [
+                "Which items are vegan and gluten-free, and what do they cost?",
+                "Add 2 kg of tomatoes and one bunch of plantain to my basket.",
+                "Order 3 kg of rice for pickup as soon as possible. My name is Adaeze Okafor.",
+                "Do you sell yams, and how much is one tuber?",
+                "Can I pay with a card online, or get a discount?",
+                "What time do you close today, and where is the stall?"
+            ],
+            "tags": [
+                "agentified-website"
+            ]
+        }
+    ],
+    "peer_policy": {
+        "deny_origins": [],
+        "mode": "closed",
+        "note": "Local agents and page-local actions only. Other agent sites may call this network; its bridge shares only the public catalogue read."
+    },
+    "theme": {
+        "primary": "#1b6b3a"
+    }
+}

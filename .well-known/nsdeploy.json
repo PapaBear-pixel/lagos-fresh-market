@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "lagos_fresh_market",
+        "market_assistant"
+      ],
+      "front_man": "market_assistant",
+      "network": "lagos_fresh_market",
+      "url": "lagos_fresh_market"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}

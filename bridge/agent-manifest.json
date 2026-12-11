@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "lagos_fresh_market"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
